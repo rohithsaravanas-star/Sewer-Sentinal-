@@ -1,0 +1,13 @@
+# PlatformIO
+.pio
+.piobuild
+.piopkg
+
+# VSCode
+.vscode/
+!.vscode/extensions.json
+
+# Environment / OS
+.DS_Store
+Thumbs.db
+*.log
